@@ -6,6 +6,8 @@ authenticated encryption and PBKDF2-HMAC-SHA256 to turn your password into a
 key, so a wrong password or a single flipped byte makes decryption fail
 loudly instead of producing corrupted output.
 
+![Lockbox terminal demo](docs/screenshots/terminal.png)
+
 ## Example
 
 ```console

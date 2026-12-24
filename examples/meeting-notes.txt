@@ -1,0 +1,9 @@
+Meeting notes, 12 March
+
+- Budget approved for the new lab machines.
+- Alice owns the network diagram, due Friday.
+- Reminder: rotate the shared drive password before the audit.
+- The spare keys are in the blue drawer, second from the top.
+
+This is a sample file. Encrypt it with Lockbox, then try opening the
+result in a text editor: all you should see is random bytes.
